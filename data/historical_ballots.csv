@@ -1,0 +1,435 @@
+date,state,seat,ballot_order,party_on_ballot,votes
+2023-08-12,Negeri Sembilan,N.01 Chennah,1,PN,3688
+2023-08-12,Negeri Sembilan,N.01 Chennah,2,PH,5888
+2023-08-12,Negeri Sembilan,N.02 Pertang,1,BN,5634
+2023-08-12,Negeri Sembilan,N.02 Pertang,2,PN,2844
+2023-08-12,Negeri Sembilan,N.03 Sungai Lui,1,BN,6939
+2023-08-12,Negeri Sembilan,N.03 Sungai Lui,2,PN,6404
+2023-08-12,Negeri Sembilan,N.04 Klawang,1,BEBAS,364
+2023-08-12,Negeri Sembilan,N.04 Klawang,2,PN,4021
+2023-08-12,Negeri Sembilan,N.04 Klawang,3,PH,4598
+2023-08-12,Negeri Sembilan,N.05 Serting,1,PN,10312
+2023-08-12,Negeri Sembilan,N.05 Serting,2,BN,9469
+2023-08-12,Negeri Sembilan,N.06 Palong,1,PN,7376
+2023-08-12,Negeri Sembilan,N.06 Palong,2,BN,7940
+2023-08-12,Negeri Sembilan,N.07 Jeram Padang,1,BN,5462
+2023-08-12,Negeri Sembilan,N.07 Jeram Padang,2,PN,4769
+2023-08-12,Negeri Sembilan,N.08 Bahau,1,PN,3531
+2023-08-12,Negeri Sembilan,N.08 Bahau,2,PH,11939
+2023-08-12,Negeri Sembilan,N.09 Lenggeng,1,BEBAS,404
+2023-08-12,Negeri Sembilan,N.09 Lenggeng,2,PN,9355
+2023-08-12,Negeri Sembilan,N.09 Lenggeng,3,BN,10040
+2023-08-12,Negeri Sembilan,N.10 Nilai,1,PN,8244
+2023-08-12,Negeri Sembilan,N.10 Nilai,2,BEBAS,1430
+2023-08-12,Negeri Sembilan,N.10 Nilai,3,BEBAS,57
+2023-08-12,Negeri Sembilan,N.10 Nilai,4,PH,19133
+2023-08-12,Negeri Sembilan,N.11 Lobak,1,PN,853
+2023-08-12,Negeri Sembilan,N.11 Lobak,2,PH,14357
+2023-08-12,Negeri Sembilan,N.12 Temiang,1,PH,5710
+2023-08-12,Negeri Sembilan,N.12 Temiang,2,MUDA,640
+2023-08-12,Negeri Sembilan,N.12 Temiang,3,PN,2642
+2023-08-12,Negeri Sembilan,N.13 Sikamat,1,PN,10068
+2023-08-12,Negeri Sembilan,N.13 Sikamat,2,PH,12730
+2023-08-12,Negeri Sembilan,N.13 Sikamat,3,BEBAS,83
+2023-08-12,Negeri Sembilan,N.13 Sikamat,4,BEBAS,339
+2023-08-12,Negeri Sembilan,N.14 Ampangan,1,PH,6054
+2023-08-12,Negeri Sembilan,N.14 Ampangan,2,PN,5725
+2023-08-12,Negeri Sembilan,N.14 Ampangan,3,BEBAS,3079
+2023-08-12,Negeri Sembilan,N.15 Juasseh,1,PN,4471
+2023-08-12,Negeri Sembilan,N.15 Juasseh,2,BN,4549
+2023-08-12,Negeri Sembilan,N.16 Seri Menanti,1,BN,3711
+2023-08-12,Negeri Sembilan,N.16 Seri Menanti,2,PN,3341
+2023-08-12,Negeri Sembilan,N.17 Senaling,1,BN,3724
+2023-08-12,Negeri Sembilan,N.17 Senaling,2,PN,3062
+2023-08-12,Negeri Sembilan,N.18 Pilah,1,PN,5143
+2023-08-12,Negeri Sembilan,N.18 Pilah,2,PH,6222
+2023-08-12,Negeri Sembilan,N.19 Johol,1,BN,5228
+2023-08-12,Negeri Sembilan,N.19 Johol,2,PN,3111
+2023-08-12,Negeri Sembilan,N.20 Labu,1,PN,11661
+2023-08-12,Negeri Sembilan,N.20 Labu,2,PH,10021
+2023-08-12,Negeri Sembilan,N.21 Bukit Kepayang,1,PN,4942
+2023-08-12,Negeri Sembilan,N.21 Bukit Kepayang,2,BEBAS,921
+2023-08-12,Negeri Sembilan,N.21 Bukit Kepayang,3,PH,24626
+2023-08-12,Negeri Sembilan,N.22 Rahang,1,PH,9868
+2023-08-12,Negeri Sembilan,N.22 Rahang,2,PN,3436
+2023-08-12,Negeri Sembilan,N.23 Mambau,1,PH,17039
+2023-08-12,Negeri Sembilan,N.23 Mambau,2,BEBAS,163
+2023-08-12,Negeri Sembilan,N.23 Mambau,3,PN,2099
+2023-08-12,Negeri Sembilan,N.24 Seremban Jaya,1,PH,17080
+2023-08-12,Negeri Sembilan,N.24 Seremban Jaya,2,PN,4377
+2023-08-12,Negeri Sembilan,N.25 Paroi,1,BEBAS,944
+2023-08-12,Negeri Sembilan,N.25 Paroi,2,PH,18301
+2023-08-12,Negeri Sembilan,N.25 Paroi,3,PN,23840
+2023-08-12,Negeri Sembilan,N.26 Chembong,1,PN,6926
+2023-08-12,Negeri Sembilan,N.26 Chembong,2,BN,11261
+2023-08-12,Negeri Sembilan,N.27 Rantau,1,PN,6677
+2023-08-12,Negeri Sembilan,N.27 Rantau,2,BN,16957
+2023-08-12,Negeri Sembilan,N.28 Kota,1,BN,5869
+2023-08-12,Negeri Sembilan,N.28 Kota,2,PN,5734
+2023-08-12,Negeri Sembilan,N.29 Chuah,1,PN,1874
+2023-08-12,Negeri Sembilan,N.29 Chuah,2,PH,8172
+2023-08-12,Negeri Sembilan,N.30 Lukut,1,PN,3561
+2023-08-12,Negeri Sembilan,N.30 Lukut,2,PH,13696
+2023-08-12,Negeri Sembilan,N.31 Bagan Pinang,1,PN,10921
+2023-08-12,Negeri Sembilan,N.31 Bagan Pinang,2,BN,7495
+2023-08-12,Negeri Sembilan,N.32 Linggi,1,BN,7832
+2023-08-12,Negeri Sembilan,N.32 Linggi,2,PN,6371
+2023-08-12,Negeri Sembilan,N.33 Sri Tanjung,1,PN,4243
+2023-08-12,Negeri Sembilan,N.33 Sri Tanjung,2,PH,8239
+2023-08-12,Negeri Sembilan,N.34 Gemas,1,PN,11653
+2023-08-12,Negeri Sembilan,N.34 Gemas,2,BN,8533
+2023-08-12,Negeri Sembilan,N.35 Gemencheh,1,PN,6471
+2023-08-12,Negeri Sembilan,N.35 Gemencheh,2,BN,8905
+2023-08-12,Negeri Sembilan,N.36 Repah,1,PN,5557
+2023-08-12,Negeri Sembilan,N.36 Repah,2,PH,11507
+2021-11-20,Melaka,N.01 Kuala Linggi,1,BN,3554
+2021-11-20,Melaka,N.01 Kuala Linggi,2,PH,1718
+2021-11-20,Melaka,N.01 Kuala Linggi,3,BEBAS,51
+2021-11-20,Melaka,N.01 Kuala Linggi,4,PN,1645
+2021-11-20,Melaka,N.02 Tanjung Bidara,1,PN,3195
+2021-11-20,Melaka,N.02 Tanjung Bidara,2,PH,489
+2021-11-20,Melaka,N.02 Tanjung Bidara,3,BN,3559
+2021-11-20,Melaka,N.03 Ayer Limau,1,BN,3838
+2021-11-20,Melaka,N.03 Ayer Limau,2,PH,798
+2021-11-20,Melaka,N.03 Ayer Limau,3,PN,2753
+2021-11-20,Melaka,N.04 Lendu,1,PN,1382
+2021-11-20,Melaka,N.04 Lendu,2,PH,1155
+2021-11-20,Melaka,N.04 Lendu,3,BN,4486
+2021-11-20,Melaka,N.05 Taboh Naning,1,PN,1345
+2021-11-20,Melaka,N.05 Taboh Naning,2,BN,3170
+2021-11-20,Melaka,N.05 Taboh Naning,3,PH,1024
+2021-11-20,Melaka,N.06 Rembia,1,BEBAS,64
+2021-11-20,Melaka,N.06 Rembia,2,PH,3364
+2021-11-20,Melaka,N.06 Rembia,3,BEBAS,67
+2021-11-20,Melaka,N.06 Rembia,4,BN,4224
+2021-11-20,Melaka,N.06 Rembia,5,PN,2433
+2021-11-20,Melaka,N.07 Gadek,1,BN,3022
+2021-11-20,Melaka,N.07 Gadek,2,BEBAS,60
+2021-11-20,Melaka,N.07 Gadek,3,PUTRA,68
+2021-11-20,Melaka,N.07 Gadek,4,BEBAS,23
+2021-11-20,Melaka,N.07 Gadek,5,PN,2041
+2021-11-20,Melaka,N.07 Gadek,6,PH,2463
+2021-11-20,Melaka,N.08 Machap Jaya,1,BN,3732
+2021-11-20,Melaka,N.08 Machap Jaya,2,PH,2794
+2021-11-20,Melaka,N.08 Machap Jaya,3,IMAN,167
+2021-11-20,Melaka,N.08 Machap Jaya,4,BEBAS,101
+2021-11-20,Melaka,N.08 Machap Jaya,5,PN,1202
+2021-11-20,Melaka,N.09 Durian Tunggal,1,BEBAS,58
+2021-11-20,Melaka,N.09 Durian Tunggal,2,BN,3663
+2021-11-20,Melaka,N.09 Durian Tunggal,3,PH,3104
+2021-11-20,Melaka,N.09 Durian Tunggal,4,PN,2208
+2021-11-20,Melaka,N.10 Asahan,1,BEBAS,44
+2021-11-20,Melaka,N.10 Asahan,2,BN,5659
+2021-11-20,Melaka,N.10 Asahan,3,BEBAS,99
+2021-11-20,Melaka,N.10 Asahan,4,PN,1364
+2021-11-20,Melaka,N.10 Asahan,5,PH,2666
+2021-11-20,Melaka,N.10 Asahan,6,BEBAS,136
+2021-11-20,Melaka,N.11 Sungai Udang,1,BN,6259
+2021-11-20,Melaka,N.11 Sungai Udang,2,PN,6789
+2021-11-20,Melaka,N.11 Sungai Udang,3,PH,2035
+2021-11-20,Melaka,N.11 Sungai Udang,4,BEBAS,471
+2021-11-20,Melaka,N.12 Pantai Kundor,1,PN,3133
+2021-11-20,Melaka,N.12 Pantai Kundor,2,PH,2799
+2021-11-20,Melaka,N.12 Pantai Kundor,3,BN,3960
+2021-11-20,Melaka,N.13 Paya Rumput,1,BN,6830
+2021-11-20,Melaka,N.13 Paya Rumput,2,PH,6201
+2021-11-20,Melaka,N.13 Paya Rumput,3,PN,3972
+2021-11-20,Melaka,N.13 Paya Rumput,4,PUTRA,81
+2021-11-20,Melaka,N.13 Paya Rumput,5,BEBAS,127
+2021-11-20,Melaka,N.14 Kelebang,1,PN,3884
+2021-11-20,Melaka,N.14 Kelebang,2,BN,5028
+2021-11-20,Melaka,N.14 Kelebang,3,PH,4152
+2021-11-20,Melaka,N.15 Pengkalan Batu,1,PH,4708
+2021-11-20,Melaka,N.15 Pengkalan Batu,2,PN,2681
+2021-11-20,Melaka,N.15 Pengkalan Batu,3,BEBAS,1218
+2021-11-20,Melaka,N.15 Pengkalan Batu,4,PUTRA,82
+2021-11-20,Melaka,N.15 Pengkalan Batu,5,BN,4839
+2021-11-20,Melaka,N.16 Ayer Keroh,1,PN,2479
+2021-11-20,Melaka,N.16 Ayer Keroh,2,PH,9459
+2021-11-20,Melaka,N.16 Ayer Keroh,3,BN,3835
+2021-11-20,Melaka,N.17 Bukit Katil,1,BN,5748
+2021-11-20,Melaka,N.17 Bukit Katil,2,BEBAS,109
+2021-11-20,Melaka,N.17 Bukit Katil,3,PH,6805
+2021-11-20,Melaka,N.17 Bukit Katil,4,PN,3715
+2021-11-20,Melaka,N.18 Ayer Molek,1,BN,6348
+2021-11-20,Melaka,N.18 Ayer Molek,2,BEBAS,90
+2021-11-20,Melaka,N.18 Ayer Molek,3,PN,3546
+2021-11-20,Melaka,N.18 Ayer Molek,4,PH,2446
+2021-11-20,Melaka,N.19 Kesidang,1,PH,14769
+2021-11-20,Melaka,N.19 Kesidang,2,PN,3124
+2021-11-20,Melaka,N.19 Kesidang,3,BN,4532
+2021-11-20,Melaka,N.20 Kota Laksamana,1,PN,1190
+2021-11-20,Melaka,N.20 Kota Laksamana,2,BN,2014
+2021-11-20,Melaka,N.20 Kota Laksamana,3,PH,13508
+2021-11-20,Melaka,N.21 Duyong,1,BEBAS,60
+2021-11-20,Melaka,N.21 Duyong,2,PUTRA,52
+2021-11-20,Melaka,N.21 Duyong,3,BN,4684
+2021-11-20,Melaka,N.21 Duyong,4,PH,4484
+2021-11-20,Melaka,N.21 Duyong,5,PN,2874
+2021-11-20,Melaka,N.21 Duyong,6,BEBAS,57
+2021-11-20,Melaka,N.22 Bandar Hilir,1,BEBAS,159
+2021-11-20,Melaka,N.22 Bandar Hilir,2,PH,9091
+2021-11-20,Melaka,N.22 Bandar Hilir,3,BN,1313
+2021-11-20,Melaka,N.22 Bandar Hilir,4,PN,634
+2021-11-20,Melaka,N.23 Telok Mas,1,PN,3976
+2021-11-20,Melaka,N.23 Telok Mas,2,BEBAS,153
+2021-11-20,Melaka,N.23 Telok Mas,3,PH,3891
+2021-11-20,Melaka,N.23 Telok Mas,4,BN,6052
+2021-11-20,Melaka,N.24 Bemban,1,PN,4211
+2021-11-20,Melaka,N.24 Bemban,2,BEBAS,130
+2021-11-20,Melaka,N.24 Bemban,3,BEBAS,850
+2021-11-20,Melaka,N.24 Bemban,4,PH,3095
+2021-11-20,Melaka,N.24 Bemban,5,BN,3883
+2021-11-20,Melaka,N.25 Rim,1,PN,2710
+2021-11-20,Melaka,N.25 Rim,2,PH,2163
+2021-11-20,Melaka,N.25 Rim,3,BN,4037
+2021-11-20,Melaka,N.26 Serkam,1,BEBAS,99
+2021-11-20,Melaka,N.26 Serkam,2,PN,4959
+2021-11-20,Melaka,N.26 Serkam,3,PH,1535
+2021-11-20,Melaka,N.26 Serkam,4,BN,5038
+2021-11-20,Melaka,N.27 Merlimau,1,PH,2385
+2021-11-20,Melaka,N.27 Merlimau,2,BN,5633
+2021-11-20,Melaka,N.27 Merlimau,3,PN,1622
+2021-11-20,Melaka,N.28 Sungai Rambai,1,PN,2664
+2021-11-20,Melaka,N.28 Sungai Rambai,2,PH,1356
+2021-11-20,Melaka,N.28 Sungai Rambai,3,PUTRA,84
+2021-11-20,Melaka,N.28 Sungai Rambai,4,BN,3801
+2022-03-12,Johor,N.01 Buloh Kasap,1,PKR,3579
+2022-03-12,Johor,N.01 Buloh Kasap,2,PEJUANG,190
+2022-03-12,Johor,N.01 Buloh Kasap,3,PN,2999
+2022-03-12,Johor,N.01 Buloh Kasap,4,BN,8956
+2022-03-12,Johor,N.02 Jementah,1,BN,8163
+2022-03-12,Johor,N.02 Jementah,2,PN,4654
+2022-03-12,Johor,N.02 Jementah,3,PH,8877
+2022-03-12,Johor,N.03 Pemanis,1,PN,3825
+2022-03-12,Johor,N.03 Pemanis,2,PEJUANG,247
+2022-03-12,Johor,N.03 Pemanis,3,PKR,4491
+2022-03-12,Johor,N.03 Pemanis,4,BN,8678
+2022-03-12,Johor,N.04 Kemelah,1,PH,5907
+2022-03-12,Johor,N.04 Kemelah,2,PEJUANG,214
+2022-03-12,Johor,N.04 Kemelah,3,PN,4639
+2022-03-12,Johor,N.04 Kemelah,4,BN,7518
+2022-03-12,Johor,N.05 Tenang,1,PN,2729
+2022-03-12,Johor,N.05 Tenang,2,PEJUANG,224
+2022-03-12,Johor,N.05 Tenang,3,BN,5380
+2022-03-12,Johor,N.05 Tenang,4,MUDA,3644
+2022-03-12,Johor,N.06 Bekok,1,PH,3467
+2022-03-12,Johor,N.06 Bekok,2,PN,2881
+2022-03-12,Johor,N.06 Bekok,3,BN,7036
+2022-03-12,Johor,N.06 Bekok,4,WARISAN,330
+2022-03-12,Johor,N.07 Bukit Kepong,1,PN,9873
+2022-03-12,Johor,N.07 Bukit Kepong,2,MUDA,3076
+2022-03-12,Johor,N.07 Bukit Kepong,3,BN,9163
+2022-03-12,Johor,N.07 Bukit Kepong,4,PEJUANG,191
+2022-03-12,Johor,N.08 Bukit Pasir,1,PEJUANG,196
+2022-03-12,Johor,N.08 Bukit Pasir,2,BN,6048
+2022-03-12,Johor,N.08 Bukit Pasir,3,BEBAS,207
+2022-03-12,Johor,N.08 Bukit Pasir,4,PH,4676
+2022-03-12,Johor,N.08 Bukit Pasir,5,PN,5850
+2022-03-12,Johor,N.08 Bukit Pasir,6,BEBAS,1860
+2022-03-12,Johor,N.09 Gambir,1,PEJUANG,220
+2022-03-12,Johor,N.09 Gambir,2,BN,7960
+2022-03-12,Johor,N.09 Gambir,3,PKR,4509
+2022-03-12,Johor,N.09 Gambir,4,PN,4814
+2022-03-12,Johor,N.10 Tangkak,1,PH,8105
+2022-03-12,Johor,N.10 Tangkak,2,BN,7733
+2022-03-12,Johor,N.10 Tangkak,3,PEJUANG,789
+2022-03-12,Johor,N.10 Tangkak,4,PN,3092
+2022-03-12,Johor,N.10 Tangkak,5,BEBAS,121
+2022-03-12,Johor,N.11 Serom,1,PN,7808
+2022-03-12,Johor,N.11 Serom,2,PH,5509
+2022-03-12,Johor,N.11 Serom,3,PEJUANG,332
+2022-03-12,Johor,N.11 Serom,4,BN,8507
+2022-03-12,Johor,N.12 Bentayan,1,PH,10973
+2022-03-12,Johor,N.12 Bentayan,2,BN,3497
+2022-03-12,Johor,N.12 Bentayan,3,PN,2534
+2022-03-12,Johor,N.13 Simpang Jeram,1,PEJUANG,208
+2022-03-12,Johor,N.13 Simpang Jeram,2,PN,6350
+2022-03-12,Johor,N.13 Simpang Jeram,3,PH,8749
+2022-03-12,Johor,N.13 Simpang Jeram,4,BN,6062
+2022-03-12,Johor,N.14 Bukit Naning,1,PKR,3317
+2022-03-12,Johor,N.14 Bukit Naning,2,BEBAS,1514
+2022-03-12,Johor,N.14 Bukit Naning,3,BN,5437
+2022-03-12,Johor,N.14 Bukit Naning,4,PN,3902
+2022-03-12,Johor,N.14 Bukit Naning,5,PEJUANG,86
+2022-03-12,Johor,N.15 Maharani,1,PBM,190
+2022-03-12,Johor,N.15 Maharani,2,BN,5861
+2022-03-12,Johor,N.15 Maharani,3,PH,6522
+2022-03-12,Johor,N.15 Maharani,4,PN,7559
+2022-03-12,Johor,N.15 Maharani,5,PEJUANG,292
+2022-03-12,Johor,N.15 Maharani,6,BEBAS,592
+2022-03-12,Johor,N.16 Sungai Balang,1,PKR,3576
+2022-03-12,Johor,N.16 Sungai Balang,2,BN,8294
+2022-03-12,Johor,N.16 Sungai Balang,3,PN,6001
+2022-03-12,Johor,N.16 Sungai Balang,4,PEJUANG,329
+2022-03-12,Johor,N.17 Semerah,1,PUTRA,247
+2022-03-12,Johor,N.17 Semerah,2,BN,12542
+2022-03-12,Johor,N.17 Semerah,3,PKR,6265
+2022-03-12,Johor,N.17 Semerah,4,PN,8501
+2022-03-12,Johor,N.17 Semerah,5,PEJUANG,361
+2022-03-12,Johor,N.18 Sri Medan,1,PKR,1537
+2022-03-12,Johor,N.18 Sri Medan,2,BN,13165
+2022-03-12,Johor,N.18 Sri Medan,3,PN,6891
+2022-03-12,Johor,N.18 Sri Medan,4,PEJUANG,159
+2022-03-12,Johor,N.19 Yong Peng,1,BN,9870
+2022-03-12,Johor,N.19 Yong Peng,2,PH,7129
+2022-03-12,Johor,N.19 Yong Peng,3,PN,1681
+2022-03-12,Johor,N.20 Semarang,1,PEJUANG,230
+2022-03-12,Johor,N.20 Semarang,2,PKR,1331
+2022-03-12,Johor,N.20 Semarang,3,PN,5276
+2022-03-12,Johor,N.20 Semarang,4,BN,11122
+2022-03-12,Johor,N.21 Parit Yaani,1,PEJUANG,239
+2022-03-12,Johor,N.21 Parit Yaani,2,PN,5435
+2022-03-12,Johor,N.21 Parit Yaani,3,BN,9070
+2022-03-12,Johor,N.21 Parit Yaani,4,PH,8776
+2022-03-12,Johor,N.22 Parit Raja,1,BN,10634
+2022-03-12,Johor,N.22 Parit Raja,2,PN,6415
+2022-03-12,Johor,N.22 Parit Raja,3,MUDA,3893
+2022-03-12,Johor,N.22 Parit Raja,4,PEJUANG,510
+2022-03-12,Johor,N.23 Penggaram,1,PN,5276
+2022-03-12,Johor,N.23 Penggaram,2,PH,18208
+2022-03-12,Johor,N.23 Penggaram,3,BEBAS,2190
+2022-03-12,Johor,N.23 Penggaram,4,BN,8252
+2022-03-12,Johor,N.24 Senggarang,1,BN,9725
+2022-03-12,Johor,N.24 Senggarang,2,BEBAS,227
+2022-03-12,Johor,N.24 Senggarang,3,PN,5624
+2022-03-12,Johor,N.24 Senggarang,4,PH,5813
+2022-03-12,Johor,N.24 Senggarang,5,PEJUANG,168
+2022-03-12,Johor,N.25 Rengit,1,PN,5983
+2022-03-12,Johor,N.25 Rengit,2,PEJUANG,206
+2022-03-12,Johor,N.25 Rengit,3,BN,7903
+2022-03-12,Johor,N.25 Rengit,4,PKR,2065
+2022-03-12,Johor,N.26 Machap,1,MUDA,3493
+2022-03-12,Johor,N.26 Machap,2,PN,4486
+2022-03-12,Johor,N.26 Machap,3,BN,11029
+2022-03-12,Johor,N.26 Machap,4,PEJUANG,465
+2022-03-12,Johor,N.27 Layang-Layang,1,PKR,4736
+2022-03-12,Johor,N.27 Layang-Layang,2,PN,1278
+2022-03-12,Johor,N.27 Layang-Layang,3,BN,7551
+2022-03-12,Johor,N.27 Layang-Layang,4,PEJUANG,164
+2022-03-12,Johor,N.28 Mengkibol,1,BN,9706
+2022-03-12,Johor,N.28 Mengkibol,2,PN,4116
+2022-03-12,Johor,N.28 Mengkibol,3,PH,19813
+2022-03-12,Johor,N.29 Mahkota,1,PH,11445
+2022-03-12,Johor,N.29 Mahkota,2,BN,16611
+2022-03-12,Johor,N.29 Mahkota,3,PN,7614
+2022-03-12,Johor,N.29 Mahkota,4,WARISAN,555
+2022-03-12,Johor,N.30 Paloh,1,PN,1512
+2022-03-12,Johor,N.30 Paloh,2,PH,4901
+2022-03-12,Johor,N.30 Paloh,3,BN,8077
+2022-03-12,Johor,N.30 Paloh,4,PEJUANG,181
+2022-03-12,Johor,N.31 Kahang,1,BN,10486
+2022-03-12,Johor,N.31 Kahang,2,PH,2181
+2022-03-12,Johor,N.31 Kahang,3,PEJUANG,273
+2022-03-12,Johor,N.31 Kahang,4,PN,3788
+2022-03-12,Johor,N.32 Endau,1,PN,8433
+2022-03-12,Johor,N.32 Endau,2,BEBAS,77
+2022-03-12,Johor,N.32 Endau,3,PH,1154
+2022-03-12,Johor,N.32 Endau,4,PEJUANG,145
+2022-03-12,Johor,N.32 Endau,5,BN,5392
+2022-03-12,Johor,N.33 Tenggaroh,1,PEJUANG,213
+2022-03-12,Johor,N.33 Tenggaroh,2,PKR,1529
+2022-03-12,Johor,N.33 Tenggaroh,3,BN,10528
+2022-03-12,Johor,N.33 Tenggaroh,4,PN,9172
+2022-03-12,Johor,N.34 Panti,1,PN,6745
+2022-03-12,Johor,N.34 Panti,2,PH,2314
+2022-03-12,Johor,N.34 Panti,3,PEJUANG,334
+2022-03-12,Johor,N.34 Panti,4,BN,12599
+2022-03-12,Johor,N.35 Pasir Raja,1,BN,9381
+2022-03-12,Johor,N.35 Pasir Raja,2,PKR,1976
+2022-03-12,Johor,N.35 Pasir Raja,3,PN,4493
+2022-03-12,Johor,N.35 Pasir Raja,4,PEJUANG,265
+2022-03-12,Johor,N.36 Sedili,1,PEJUANG,211
+2022-03-12,Johor,N.36 Sedili,2,PN,6384
+2022-03-12,Johor,N.36 Sedili,3,BN,12063
+2022-03-12,Johor,N.36 Sedili,4,PH,333
+2022-03-12,Johor,N.37 Johor Lama,1,PKR,1527
+2022-03-12,Johor,N.37 Johor Lama,2,PN,6132
+2022-03-12,Johor,N.37 Johor Lama,3,BN,12171
+2022-03-12,Johor,N.37 Johor Lama,4,PEJUANG,268
+2022-03-12,Johor,N.38 Penawar,1,PH,693
+2022-03-12,Johor,N.38 Penawar,2,PN,4904
+2022-03-12,Johor,N.38 Penawar,3,PEJUANG,521
+2022-03-12,Johor,N.38 Penawar,4,BN,12409
+2022-03-12,Johor,N.39 Tanjung Surat,1,PEJUANG,110
+2022-03-12,Johor,N.39 Tanjung Surat,2,BN,9850
+2022-03-12,Johor,N.39 Tanjung Surat,3,PKR,800
+2022-03-12,Johor,N.39 Tanjung Surat,4,PN,3947
+2022-03-12,Johor,N.40 Tiram,1,BEBAS,365
+2022-03-12,Johor,N.40 Tiram,2,PKR,12550
+2022-03-12,Johor,N.40 Tiram,3,PN,17658
+2022-03-12,Johor,N.40 Tiram,4,PBM,860
+2022-03-12,Johor,N.40 Tiram,5,BN,22939
+2022-03-12,Johor,N.40 Tiram,6,PEJUANG,1391
+2022-03-12,Johor,N.40 Tiram,7,BEBAS,654
+2022-03-12,Johor,N.41 Puteri Wangsa,1,BEBAS,398
+2022-03-12,Johor,N.41 Puteri Wangsa,2,BN,15770
+2022-03-12,Johor,N.41 Puteri Wangsa,3,PEJUANG,2468
+2022-03-12,Johor,N.41 Puteri Wangsa,4,PN,8957
+2022-03-12,Johor,N.41 Puteri Wangsa,5,PBM,2471
+2022-03-12,Johor,N.41 Puteri Wangsa,6,MUDA,22884
+2022-03-12,Johor,N.42 Johor Jaya,1,BN,17860
+2022-03-12,Johor,N.42 Johor Jaya,2,WARISAN,1448
+2022-03-12,Johor,N.42 Johor Jaya,3,PH,19782
+2022-03-12,Johor,N.42 Johor Jaya,4,PN,8307
+2022-03-12,Johor,N.43 Permas,1,PEJUANG,1036
+2022-03-12,Johor,N.43 Permas,2,BN,23492
+2022-03-12,Johor,N.43 Permas,3,WARISAN,1412
+2022-03-12,Johor,N.43 Permas,4,PN,15566
+2022-03-12,Johor,N.43 Permas,5,PH,14521
+2022-03-12,Johor,N.44 Larkin,1,PEJUANG,810
+2022-03-12,Johor,N.44 Larkin,2,MUDA,4948
+2022-03-12,Johor,N.44 Larkin,3,PKR,6448
+2022-03-12,Johor,N.44 Larkin,4,PN,9875
+2022-03-12,Johor,N.44 Larkin,5,BEBAS,299
+2022-03-12,Johor,N.44 Larkin,6,BN,16053
+2022-03-12,Johor,N.45 Stulang,1,PN,3789
+2022-03-12,Johor,N.45 Stulang,2,PBM,1359
+2022-03-12,Johor,N.45 Stulang,3,BEBAS,594
+2022-03-12,Johor,N.45 Stulang,4,PH,12499
+2022-03-12,Johor,N.45 Stulang,5,BN,9633
+2022-03-12,Johor,N.46 Perling,1,PN,8829
+2022-03-12,Johor,N.46 Perling,2,BN,15281
+2022-03-12,Johor,N.46 Perling,3,PH,18628
+2022-03-12,Johor,N.47 Kempas,1,BN,11919
+2022-03-12,Johor,N.47 Kempas,2,BEBAS,271
+2022-03-12,Johor,N.47 Kempas,3,BEBAS,158
+2022-03-12,Johor,N.47 Kempas,4,PKR,8405
+2022-03-12,Johor,N.47 Kempas,5,PEJUANG,1358
+2022-03-12,Johor,N.47 Kempas,6,BEBAS,480
+2022-03-12,Johor,N.47 Kempas,7,PN,8036
+2022-03-12,Johor,N.48 Skudai,1,PH,26359
+2022-03-12,Johor,N.48 Skudai,2,PN,6258
+2022-03-12,Johor,N.48 Skudai,3,BN,12416
+2022-03-12,Johor,N.49 Kota Iskandar,1,BN,23133
+2022-03-12,Johor,N.49 Kota Iskandar,2,PN,12503
+2022-03-12,Johor,N.49 Kota Iskandar,3,PEJUANG,1308
+2022-03-12,Johor,N.49 Kota Iskandar,4,PH,18773
+2022-03-12,Johor,N.49 Kota Iskandar,5,PSM,997
+2022-03-12,Johor,N.50 Bukit Permai,1,MUDA,6134
+2022-03-12,Johor,N.50 Bukit Permai,2,BN,10889
+2022-03-12,Johor,N.50 Bukit Permai,3,PN,5108
+2022-03-12,Johor,N.50 Bukit Permai,4,PEJUANG,385
+2022-03-12,Johor,N.51 Bukit Batu,1,WARISAN,1349
+2022-03-12,Johor,N.51 Bukit Batu,2,PKR,9439
+2022-03-12,Johor,N.51 Bukit Batu,3,PN,3989
+2022-03-12,Johor,N.51 Bukit Batu,4,BN,9302
+2022-03-12,Johor,N.52 Senai,1,PN,4802
+2022-03-12,Johor,N.52 Senai,2,BN,10604
+2022-03-12,Johor,N.52 Senai,3,PH,16525
+2022-03-12,Johor,N.53 Benut,1,PEJUANG,139
+2022-03-12,Johor,N.53 Benut,2,PN,5037
+2022-03-12,Johor,N.53 Benut,3,PKR,1200
+2022-03-12,Johor,N.53 Benut,4,BN,10896
+2022-03-12,Johor,N.54 Pulai Sebatang,1,PN,5967
+2022-03-12,Johor,N.54 Pulai Sebatang,2,PH,6148
+2022-03-12,Johor,N.54 Pulai Sebatang,3,BN,12473
+2022-03-12,Johor,N.54 Pulai Sebatang,4,PEJUANG,329
+2022-03-12,Johor,N.55 Pekan Nanas,1,BN,11024
+2022-03-12,Johor,N.55 Pekan Nanas,2,WARISAN,1438
+2022-03-12,Johor,N.55 Pekan Nanas,3,PN,2741
+2022-03-12,Johor,N.55 Pekan Nanas,4,PH,6189
+2022-03-12,Johor,N.56 Kukup,1,PEJUANG,927
+2022-03-12,Johor,N.56 Kukup,2,PN,3439
+2022-03-12,Johor,N.56 Kukup,3,PKR,3276
+2022-03-12,Johor,N.56 Kukup,4,BN,11640

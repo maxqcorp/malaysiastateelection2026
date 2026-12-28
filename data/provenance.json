@@ -1,0 +1,62 @@
+{
+  "publication": {
+    "author": "Thevesh Thevananthan",
+    "title": "The Malaysian Election Corpus (MECo): Federal and State-Level Election Results from 1955 to 2025",
+    "doi": "10.1038/s41597-025-06502-7",
+    "published_online": "2025-12-30",
+    "volume": 13,
+    "article": 190,
+    "volume_year": 2026,
+    "url": "https://www.nature.com/articles/s41597-025-06502-7"
+  },
+  "canonical_archive": "https://doi.org/10.7910/DVN/O4CRXK",
+  "code_archive": "https://doi.org/10.5281/zenodo.17694675",
+  "retrieved_from": "GitHub app, git/blob endpoints returned decoded UTF-8 text",
+  "repository": "https://github.com/Thevesh/paper-meco-results",
+  "repository_commit": "8cd259d1510e5d8c1bfdf5c79cc5b21974aa095f",
+  "retrieved_date": "2026-11-20",
+  "license": "CC0-1.0",
+  "source_files": [
+    {
+      "path": "data/raw_ballots.csv",
+      "git_blob_sha": "a607694e5c9b96f584b418de477ed0b251cb01ab",
+      "repository_size_bytes": 2850738,
+      "immutable_url": "https://github.com/Thevesh/paper-meco-results/blob/8cd259d1510e5d8c1bfdf5c79cc5b21974aa095f/data/raw_ballots.csv"
+    },
+    {
+      "path": "data/consol_stats.csv",
+      "git_blob_sha": "aa337b8ef81bd82d08f2652d1c8b4b17d154cf59",
+      "repository_size_bytes": 1381576,
+      "immutable_url": "https://github.com/Thevesh/paper-meco-results/blob/8cd259d1510e5d8c1bfdf5c79cc5b21974aa095f/data/consol_stats.csv"
+    },
+    {
+      "path": "data/lookup_dates.csv",
+      "git_blob_sha": "f1d379a516003dcbe90065ae4982ea442c882986"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+    }
+  ],
+  "historical_selection": [
+    {
+      "date": "2021-11-20",
+      "election": "SE-15",
+      "state": "Melaka"
+    },
+    {
+      "date": "2022-03-12",
+      "election": "SE-15",
+      "state": "Johor"
+    },
+    {
+      "date": "2023-08-12",
+      "election": "SE-15",
+      "state": "Negeri Sembilan"
+    }
+  ],
+  "transformation": "Exact date, election and state match. Retained date, state, seat, ballot order, party label and votes from ballot files, and all 15 constituency statistics fields. See ELECTORAL_SOURCES.md.",
+  "external_independence": "Different contests, shared states and MECo/ElectionData.MY curation lineage. The historical elections are a sensitivity comparison.",
+  "model_evaluation_status": "Separate ensemble fits pooled, at two to five candidates, and by earlier state election. Compute nearest neighbours, confidence, retained coverage, selection alternatives and pooled random references.",
+  "revision_check": "2026-12-26"
+}

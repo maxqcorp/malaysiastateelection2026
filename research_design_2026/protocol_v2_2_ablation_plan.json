@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "protocol_version": "2.2-derived-ablation-plan",
+  "created_at_utc": "2026-11-20T02:18:26.164665+00:00",
+  "parent_receipt": "protocol_v2_2_extension_frozen.json",
+  "status": "specified before extended evaluation streams released",
+  "rules": {
+    "reference_only": "pMC<=.05",
+    "reference_plus_agreement": "pMC<=.05 andcrossrepresentationARI>=.8",
+    "reference_plus_stability": "pMC<=.05 andraw_stability_median>=.8 andsqrt_stability_median>=.8",
+    "joint": "allreference,agreement,andbothstabilityconditions"
+  },
+  "scope": "Derived from same frozen searched fits and diagnostics; no extra fitting/threshold selection/parameter changes.",
+  "outputs": [
+    "percase numerator/denominator andconditionalWilson95intervals",
+    "retention gains/losses versusreference-only",
+    "agreement/stability failure reasons",
+    "planted-label recoverymeans forallselected,retainedandremoved datasets"
+  ],
+  "limits": [
+    "intervals condition onsharedcalibrationpoolandchosen generator",
+    "no inferenceofpoliticaltruthoruniversalerrorcontrol",
+    "reportzero/negativeincrementalvalueifobserved"
+  ]
+}
