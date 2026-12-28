@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "name": "ranked-electoral-composition-postpilot-extension-n120",
+  "status": "Postpilot extension with unchanged rules; conditional reference-model evaluation, not a universal cluster test",
+  "n": 120,
+  "repeats": 200,
+  "method": "pam",
+  "representations": [
+    "raw",
+    "sqrt"
+  ],
+  "ks": [
+    2,
+    3,
+    4
+  ],
+  "n_init": 10,
+  "reference_replicates": 199,
+  "stability_resamples": 10,
+  "subsample_fraction": 0.8,
+  "alpha": 0.05,
+  "agreement_threshold": 0.8,
+  "stability_threshold": 0.8,
+  "score_threshold": 0.35,
+  "development_seed": 1729,
+  "calibration_seed": 20261130,
+  "evaluation_seed": 20261128,
+  "reference_model": "symmetric Dirichlet(alpha=2), sorted descending within observed candidate support",
+  "reference_concentration_per_component": 2.0,
+  "search_statistic": "maximum common Hellinger silhouette over both representations and all candidate k",
+  "rep_selection": "maximum common Hellinger silhouette within each representation, smallest k breaks score ties",
+  "monte_carlo_tail": "(1 + number of reference search statistics >= observed)/(B+1)",
+  "stability_definition": "median ARI against full-data labels on shared observations across paired 80% subsamples; candidate-count stratified when variable",
+  "planted_profiles": {
+    "2": {
+      "dominant": [
+        0.85,
+        0.15
+      ],
+      "diffuse": [
+        0.54,
+        0.46
+      ]
+    },
+    "3": {
+      "dominant": [
+        0.8,
+        0.12,
+        0.08
+      ],
+      "diffuse": [
+        0.4,
+        0.33,
+        0.27
+      ]
+    },
+    "4": {
+      "dominant": [
+        0.72,
+        0.14,
+        0.09,
+        0.05
+      ],
+      "diffuse": [
+        0.32,
+        0.27,
+        0.23,
+        0.18
+      ]
+    },
+    "5": {
+      "dominant": [
+        0.68,
+        0.14,
+        0.09,
+        0.06,
+        0.03
+      ],
+      "diffuse": [
+        0.28,
+        0.23,
+        0.19,
+        0.16,
+        0.14
+      ]
+    }
+  },
+  "separated_total_concentration": 500.0,
+  "overlapping_total_concentration": 40.0,
+  "overlap_interpolation": [
+    0.4,
+    0.6
+  ],
+  "imbalance_fraction": 0.85,
+  "logistic_normal_sd": 0.8,
+  "cases": [
+    {
+      "case": "continuous_m3",
+      "scenario": "continuous_dirichlet",
+      "candidate_count": 3,
+      "planted": false
+    },
+    {
+      "case": "alternative_continuous_m3",
+      "scenario": "continuous_logistic_normal",
+      "candidate_count": 3,
+      "planted": false
+    },
+    {
+      "case": "separated_m3",
+      "scenario": "separated",
+      "candidate_count": 3,
+      "planted": true
+    },
+    {
+      "case": "overlapping_m3",
+      "scenario": "overlapping",
+      "candidate_count": 3,
+      "planted": true
+    },
+    {
+      "case": "imbalanced_m3",
+      "scenario": "imbalanced",
+      "candidate_count": 3,
+      "planted": true
+    },
+    {
+      "case": "separated_m2",
+      "scenario": "separated",
+      "candidate_count": 2,
+      "planted": true
+    },
+    {
+      "case": "separated_m4",
+      "scenario": "separated",
+      "candidate_count": 4,
+      "planted": true
+    },
+    {
+      "case": "separated_m5",
+      "scenario": "separated",
+      "candidate_count": 5,
+      "planted": true
+    },
+    {
+      "case": "variable_support_continuum",
+      "scenario": "continuous_dirichlet",
+      "candidate_count": "variable",
+      "planted": false
+    }
+  ],
+  "baselines": [
+    "score_screen",
+    "stability_screen",
+    "reference_screen",
+    "joint_protocol"
+  ],
+  "interpretation_limits": [
+    "Finite simulations support only the stated generators and parameters.",
+    "Reference compatibility does not establish political truth or universal absence of clusters.",
+    "Alternative continuous distributions may violate the chosen calibration reference.",
+    "Variable support introduces genuine structural strata; no universal false-positive interpretation is assigned.",
+    "The common reference geometry and fixed thresholds are declared choices, not empirically established optima.",
+    "This extension was specified after observing and retaining both original pilot streams; all declared rules and scenario parameters remain unchanged.",
+    "Reported binomial Wilson intervals describe independent evaluation draws conditional on a fixed simulated reference pool, not unconditional nominal error control.",
+    "200 replicates per case improve precision but do not establish external electoral validity or Q1 readiness."
+  ]
+}
