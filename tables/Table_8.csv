@@ -1,0 +1,15 @@
+﻿Table 8. Agreement and Electoral Coverage Under Four Allocation Rules
+Seats,Allocation,ARI,Two,Larger,Close,Below 50%
+43,Global,.821,31,12,3,0
+43,Candidate count,.630,16,27,1,2
+43,State,.842,30,13,1,0
+43,State × count,.687,16,27,1,1
+87,Global,.468,49,38,5,3
+87,Candidate count,.523,33,54,7,5
+87,State,.466,50,37,4,3
+87,State × count,.538,33,54,5,5
+130,Global,.382,59,71,7,6
+130,Candidate count,.317,49,81,9,8
+130,State,.392,59,71,7,6
+130,State × count,.364,49,81,8,7
+All rules take the highest scores within their allocations. Two and larger refer to fields of two and at least three candidates. Close and below 50% can overlap.

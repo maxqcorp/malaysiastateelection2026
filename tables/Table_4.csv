@@ -1,0 +1,6 @@
+﻿Table 4. Differences Between Each Constituency and Its Closest Match
+Basis for match,Gap,Other votes,Effective count,Field differs,50% crossing
+Margin only,0.17,4.89,0.147,107,16
+Raw shares,0.69,0.29,0.015,30,4
+Square roots,1.03,0.19,0.017,5,11
+The first three numeric columns give median absolute differences across 173 matches. Gap and other votes are in points. The last two count changes in field size and in whether the winner received less than half.

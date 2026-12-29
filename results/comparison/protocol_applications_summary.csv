@@ -1,0 +1,8 @@
+case,n,status,reference_tail_probability,cross_representation_ari,raw_stability,sqrt_stability,selected_k,selected_representation,score_screen,stability_screen,reference_screen,joint_supported,reference_replicates,scope
+state_Johor,56,no_supported_grouping,1.0,0.46469526747773443,0.6895891920080313,0.6399854602144828,3,sqrt,True,False,False,False,199,"dataset, not individual areas"
+state_Negeri_Sembilan,36,no_supported_grouping,1.0,0.556686417083941,1.0,0.7819706606013384,4,sqrt,True,False,False,False,199,"dataset, not individual areas"
+state_Melaka,28,no_supported_grouping,1.0,0.30409590409590403,1.0,0.749590038854345,4,sqrt,True,False,False,False,199,"dataset, not individual areas"
+state_Sarawak,53,no_supported_grouping,1.0,0.259192134859356,1.0,1.0,4,sqrt,True,True,False,False,199,"dataset, not individual areas"
+pooled173,173,no_supported_grouping,1.0,0.05075400363355132,0.9710132383558512,1.0,2,sqrt,True,True,False,False,199,"dataset, not individual areas"
+pooled_without_melaka_n02_172,172,no_supported_grouping,1.0,0.05423997376881099,0.9136978281896145,1.0,2,sqrt,True,True,False,False,199,"dataset, not individual areas"
+pooled_without_both_flagged_171,171,no_supported_grouping,1.0,0.052079872558290094,0.941611369001052,1.0,2,sqrt,True,True,False,False,199,"dataset, not individual areas"

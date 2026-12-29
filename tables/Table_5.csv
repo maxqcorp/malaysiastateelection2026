@@ -1,0 +1,7 @@
+﻿Table 5. Attainable Agreement Between Three-Medoid Partitions
+Cost allowance,Raw triples,Hellinger triples,Pairs,Lowest ARI,Highest ARI
+0.0%,1,1,1,.166,.166
+0.1%,2,6,12,.164,.166
+0.5%,11,31,341,.157,.177
+1.0%,33,87,"2,871",.150,.213
+Each allowance applies to each scale’s own minimum. No eligible triple produced a tied nearest medoid. Different triples may give identical partitions. ARI = adjusted Rand index.

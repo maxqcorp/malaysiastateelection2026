@@ -1,6 +1,6 @@
-# Full replication inputs and comparison outputs
+# Full numerical replication inputs
 
-The public code and open-licensed inputs are provided without manuscripts and without current-election data or frozen outputs pending clearance. The complete local research-only archive supplies these at the paths below. Verify supplied files against the recorded SHA-256 values. The numerical replication runner compares 46 output CSVs and nine table exports.
+All previously withheld factual extracts and frozen expected outputs listed below are now provided with the research code. Their original SHA-256 values remain unchanged. Use `python reproduce.py hashes`, `python reproduce.py check`, and `python reproduce.py rebuild ../replication-output`. Source licensing and attribution are described in DATA_LICENSES.md.
 
 | Path | SHA-256 |
 |---|---|

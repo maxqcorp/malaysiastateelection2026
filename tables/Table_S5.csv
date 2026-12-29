@@ -1,0 +1,14 @@
+﻿state,code,constituency,status,candidate_count,winner,winner_votes,runner_up,runner_up_votes,valid_votes,lead_votes,lead_pp,winner_pct,other_votes,other_pct,confidence_rank,global_43,count_43,global_87,count_87
+Johor,N51,Bukit Batu,Contested,5,BN,16899,PH,16725,35431,174,0.49,47.70,1807,5.10,152,No,No,No,No
+Johor,N13,Simpang Jeram,Contested,4,PH,12022,BN,11852,29303,170,0.58,41.03,5429,18.53,66,No,Yes,Yes,Yes
+Johor,N45,Stulang,Contested,4,PH,17560,BN,16937,37107,623,1.68,47.32,2610,7.03,137,No,No,No,No
+Johor,N46,Perling,Contested,3,BN,33468,PH,31857,68321,1611,2.36,48.99,2996,4.39,132,No,No,No,No
+Johor,N02,Jementah,Contested,3,BN,12522,PH,11609,27038,913,3.38,46.31,2907,10.75,103,No,No,No,Yes
+Negeri Sembilan,N36,Repah,Contested,2,BN,9779,PH,9335,19114,444,2.32,51.16,0,0.00,40,Yes,No,Yes,Yes
+Negeri Sembilan,N33,Sri Tanjung,Contested,5,PH,6702,BN,5367,13289,1335,10.05,50.43,1220,9.18,145,No,No,No,No
+Melaka,N02,Tanjung Bidara,Contested,2,BN,10443,PH,1100,11543,9343,80.94,90.47,0,0.00,23,Yes,No,Yes,Yes
+Sarawak,N26,Gedong,Uncontested,1,GPS,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Sarawak,N32,Simanggang,Contested,3,GPS,5881,BEBAS,5746,11689,135,1.15,50.31,62,0.53,101,No,No,No,Yes
+Sarawak,N61,Pelagus,Contested,2,PBM,3295,GPS,3107,6402,188,2.94,51.47,0,0.00,35,Yes,No,Yes,Yes
+Sarawak,N68,Tanjong Batu,Contested,2,GPS,10169,DAP,9508,19677,661,3.36,51.68,0,0.00,33,Yes,No,Yes,Yes
+Sarawak,N12,Kota Sentosa,Contested,3,GPS,11925,DAP,11050,23289,875,3.76,51.20,314,1.35,71,No,No,Yes,Yes

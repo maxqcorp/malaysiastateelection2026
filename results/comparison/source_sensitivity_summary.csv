@@ -1,0 +1,91 @@
+scenario,configuration,n,ari_against_original_shared,aligned_changed,changed_contest_ids
+exclude_melaka_n02,raw__kmeans__k2,172,1.0,0,[]
+exclude_melaka_n02,raw__kmeans__k3,172,1.0,0,[]
+exclude_melaka_n02,raw__kmeans__k4,172,1.0,0,[]
+exclude_melaka_n02,raw__kmeans__k5,172,0.618897035142186,29,"[""Melaka|2026|N01"", ""Melaka|2026|N05"", ""Melaka|2026|N10"", ""Melaka|2026|N13"", ""Melaka|2026|N20"", ""Melaka|2026|N24"", ""Negeri Sembilan|2026|N09"", ""Negeri Sembilan|2026|N14"", ""Negeri Sembilan|2026|N17"", ""Negeri Sembilan|2026|N20"", ""Negeri Sembilan|2026|N21"", ""Negeri Sembilan|2026|N22"", ""Negeri Sembilan|2026|N24"", ""Negeri Sembilan|2026|N27"", ""Negeri Sembilan|2026|N29"", ""Negeri Sembilan|2026|N35"", ""Johor|2026|N01"", ""Johor|2026|N13"", ""Johor|2026|N17"", ""Johor|2026|N20"", ""Johor|2026|N21"", ""Johor|2026|N27"", ""Johor|2026|N48"", ""Johor|2026|N49"", ""Johor|2026|N55"", ""Johor|2026|N56"", ""Sarawak|2026|N22"", ""Sarawak|2026|N31"", ""Sarawak|2026|N64""]"
+exclude_melaka_n02,raw__kmeans__k6,172,1.0,0,[]
+exclude_melaka_n02,raw__pam__k2,172,0.9767441318496711,1,"[""Sarawak|2026|N66""]"
+exclude_melaka_n02,raw__pam__k3,172,1.0,0,[]
+exclude_melaka_n02,raw__pam__k4,172,1.0,0,[]
+exclude_melaka_n02,raw__pam__k5,172,1.0,0,[]
+exclude_melaka_n02,raw__pam__k6,172,0.5976585596916192,51,"[""Melaka|2026|N03"", ""Melaka|2026|N04"", ""Melaka|2026|N08"", ""Melaka|2026|N11"", ""Melaka|2026|N12"", ""Melaka|2026|N13"", ""Melaka|2026|N16"", ""Melaka|2026|N17"", ""Melaka|2026|N19"", ""Melaka|2026|N26"", ""Negeri Sembilan|2026|N05"", ""Negeri Sembilan|2026|N06"", ""Negeri Sembilan|2026|N08"", ""Negeri Sembilan|2026|N11"", ""Negeri Sembilan|2026|N12"", ""Negeri Sembilan|2026|N13"", ""Negeri Sembilan|2026|N14"", ""Negeri Sembilan|2026|N16"", ""Negeri Sembilan|2026|N20"", ""Negeri Sembilan|2026|N22"", ""Negeri Sembilan|2026|N24"", ""Negeri Sembilan|2026|N29"", ""Negeri Sembilan|2026|N32"", ""Johor|2026|N05"", ""Johor|2026|N06"", ""Johor|2026|N09"", ""Johor|2026|N12"", ""Johor|2026|N17"", ""Johor|2026|N19"", ""Johor|2026|N21"", ""Johor|2026|N24"", ""Johor|2026|N25"", ""Johor|2026|N27"", ""Johor|2026|N36"", ""Johor|2026|N39"", ""Johor|2026|N48"", ""Johor|2026|N49"", ""Johor|2026|N53"", ""Sarawak|2026|N01"", ""Sarawak|2026|N09"", ""Sarawak|2026|N17"", ""Sarawak|2026|N18"", ""Sarawak|2026|N38"", ""Sarawak|2026|N40"", ""Sarawak|2026|N55"", ""Sarawak|2026|N60"", ""Sarawak|2026|N74"", ""Sarawak|2026|N76"", ""Sarawak|2026|N79"", ""Sarawak|2026|N80"", ""Sarawak|2026|N81""]"
+exclude_melaka_n02,raw__average_linkage__k2,172,1.0,0,[]
+exclude_melaka_n02,raw__average_linkage__k3,172,1.0,0,[]
+exclude_melaka_n02,raw__average_linkage__k4,172,1.0,0,[]
+exclude_melaka_n02,raw__average_linkage__k5,172,1.0,0,[]
+exclude_melaka_n02,raw__average_linkage__k6,172,1.0,0,[]
+exclude_melaka_n02,sqrt__kmeans__k2,172,1.0,0,[]
+exclude_melaka_n02,sqrt__kmeans__k3,172,1.0,0,[]
+exclude_melaka_n02,sqrt__kmeans__k4,172,0.9503645897503344,3,"[""Melaka|2026|N06"", ""Johor|2026|N29"", ""Sarawak|2026|N55""]"
+exclude_melaka_n02,sqrt__kmeans__k5,172,0.9139814913027258,7,"[""Melaka|2026|N21"", ""Negeri Sembilan|2026|N19"", ""Sarawak|2026|N30"", ""Sarawak|2026|N50"", ""Sarawak|2026|N53"", ""Sarawak|2026|N55"", ""Sarawak|2026|N59""]"
+exclude_melaka_n02,sqrt__kmeans__k6,172,0.9670132651079774,2,"[""Johor|2026|N44"", ""Sarawak|2026|N09""]"
+exclude_melaka_n02,sqrt__pam__k2,172,1.0,0,[]
+exclude_melaka_n02,sqrt__pam__k3,172,1.0,0,[]
+exclude_melaka_n02,sqrt__pam__k4,172,1.0,0,[]
+exclude_melaka_n02,sqrt__pam__k5,172,0.558811548896972,56,"[""Melaka|2026|N03"", ""Melaka|2026|N05"", ""Melaka|2026|N07"", ""Melaka|2026|N10"", ""Melaka|2026|N14"", ""Melaka|2026|N15"", ""Melaka|2026|N16"", ""Melaka|2026|N18"", ""Melaka|2026|N24"", ""Melaka|2026|N26"", ""Negeri Sembilan|2026|N06"", ""Negeri Sembilan|2026|N07"", ""Negeri Sembilan|2026|N10"", ""Negeri Sembilan|2026|N11"", ""Negeri Sembilan|2026|N15"", ""Negeri Sembilan|2026|N26"", ""Negeri Sembilan|2026|N33"", ""Johor|2026|N04"", ""Johor|2026|N05"", ""Johor|2026|N07"", ""Johor|2026|N08"", ""Johor|2026|N11"", ""Johor|2026|N13"", ""Johor|2026|N14"", ""Johor|2026|N15"", ""Johor|2026|N16"", ""Johor|2026|N32"", ""Johor|2026|N39"", ""Johor|2026|N40"", ""Johor|2026|N41"", ""Johor|2026|N43"", ""Johor|2026|N44"", ""Johor|2026|N49"", ""Johor|2026|N53"", ""Sarawak|2026|N09"", ""Sarawak|2026|N12"", ""Sarawak|2026|N13"", ""Sarawak|2026|N17"", ""Sarawak|2026|N19"", ""Sarawak|2026|N34"", ""Sarawak|2026|N38"", ""Sarawak|2026|N40"", ""Sarawak|2026|N46"", ""Sarawak|2026|N47"", ""Sarawak|2026|N51"", ""Sarawak|2026|N54"", ""Sarawak|2026|N55"", ""Sarawak|2026|N64"", ""Sarawak|2026|N67"", ""Sarawak|2026|N69"", ""Sarawak|2026|N73"", ""Sarawak|2026|N76"", ""Sarawak|2026|N77"", ""Sarawak|2026|N79"", ""Sarawak|2026|N80"", ""Sarawak|2026|N81""]"
+exclude_melaka_n02,sqrt__pam__k6,172,1.0,0,[]
+exclude_melaka_n02,sqrt__average_linkage__k2,172,1.0,0,[]
+exclude_melaka_n02,sqrt__average_linkage__k3,172,1.0,0,[]
+exclude_melaka_n02,sqrt__average_linkage__k4,172,1.0,0,[]
+exclude_melaka_n02,sqrt__average_linkage__k5,172,1.0,0,[]
+exclude_melaka_n02,sqrt__average_linkage__k6,172,1.0,0,[]
+exclude_both_flagged,raw__kmeans__k2,171,1.0,0,[]
+exclude_both_flagged,raw__kmeans__k3,171,1.0,0,[]
+exclude_both_flagged,raw__kmeans__k4,171,0.9362407532497845,5,"[""Melaka|2026|N24"", ""Negeri Sembilan|2026|N20"", ""Johor|2026|N12"", ""Johor|2026|N13"", ""Sarawak|2026|N51""]"
+exclude_both_flagged,raw__kmeans__k5,171,0.9496403090775247,4,"[""Melaka|2026|N05"", ""Melaka|2026|N10"", ""Sarawak|2026|N22"", ""Sarawak|2026|N64""]"
+exclude_both_flagged,raw__kmeans__k6,171,0.9556629054375005,3,"[""Melaka|2026|N18"", ""Negeri Sembilan|2026|N26"", ""Sarawak|2026|N01""]"
+exclude_both_flagged,raw__pam__k2,171,0.9766080625716221,1,"[""Sarawak|2026|N66""]"
+exclude_both_flagged,raw__pam__k3,171,1.0,0,[]
+exclude_both_flagged,raw__pam__k4,171,1.0,0,[]
+exclude_both_flagged,raw__pam__k5,171,1.0,0,[]
+exclude_both_flagged,raw__pam__k6,171,0.6612632167092102,45,"[""Melaka|2026|N03"", ""Melaka|2026|N04"", ""Melaka|2026|N08"", ""Melaka|2026|N11"", ""Melaka|2026|N12"", ""Melaka|2026|N13"", ""Melaka|2026|N17"", ""Melaka|2026|N19"", ""Melaka|2026|N26"", ""Negeri Sembilan|2026|N04"", ""Negeri Sembilan|2026|N05"", ""Negeri Sembilan|2026|N06"", ""Negeri Sembilan|2026|N08"", ""Negeri Sembilan|2026|N11"", ""Negeri Sembilan|2026|N12"", ""Negeri Sembilan|2026|N13"", ""Negeri Sembilan|2026|N14"", ""Negeri Sembilan|2026|N16"", ""Negeri Sembilan|2026|N20"", ""Negeri Sembilan|2026|N22"", ""Negeri Sembilan|2026|N24"", ""Negeri Sembilan|2026|N29"", ""Negeri Sembilan|2026|N32"", ""Johor|2026|N06"", ""Johor|2026|N12"", ""Johor|2026|N19"", ""Johor|2026|N21"", ""Johor|2026|N25"", ""Johor|2026|N36"", ""Johor|2026|N39"", ""Johor|2026|N48"", ""Johor|2026|N49"", ""Johor|2026|N53"", ""Sarawak|2026|N01"", ""Sarawak|2026|N09"", ""Sarawak|2026|N17"", ""Sarawak|2026|N18"", ""Sarawak|2026|N38"", ""Sarawak|2026|N40"", ""Sarawak|2026|N55"", ""Sarawak|2026|N60"", ""Sarawak|2026|N76"", ""Sarawak|2026|N79"", ""Sarawak|2026|N80"", ""Sarawak|2026|N81""]"
+exclude_both_flagged,raw__average_linkage__k2,171,1.0,0,[]
+exclude_both_flagged,raw__average_linkage__k3,171,1.0,0,[]
+exclude_both_flagged,raw__average_linkage__k4,171,1.0,0,[]
+exclude_both_flagged,raw__average_linkage__k5,171,1.0,0,[]
+exclude_both_flagged,raw__average_linkage__k6,171,1.0,0,[]
+exclude_both_flagged,sqrt__kmeans__k2,171,0.9766075665213896,1,"[""Negeri Sembilan|2026|N24""]"
+exclude_both_flagged,sqrt__kmeans__k3,171,1.0,0,[]
+exclude_both_flagged,sqrt__kmeans__k4,171,1.0,0,[]
+exclude_both_flagged,sqrt__kmeans__k5,171,0.9132991925973665,7,"[""Melaka|2026|N21"", ""Negeri Sembilan|2026|N19"", ""Sarawak|2026|N30"", ""Sarawak|2026|N50"", ""Sarawak|2026|N53"", ""Sarawak|2026|N55"", ""Sarawak|2026|N59""]"
+exclude_both_flagged,sqrt__kmeans__k6,171,0.9359696634458591,5,"[""Melaka|2026|N05"", ""Melaka|2026|N10"", ""Johor|2026|N44"", ""Sarawak|2026|N09"", ""Sarawak|2026|N64""]"
+exclude_both_flagged,sqrt__pam__k2,171,1.0,0,[]
+exclude_both_flagged,sqrt__pam__k3,171,1.0,0,[]
+exclude_both_flagged,sqrt__pam__k4,171,1.0,0,[]
+exclude_both_flagged,sqrt__pam__k5,171,0.565295425856435,55,"[""Melaka|2026|N03"", ""Melaka|2026|N05"", ""Melaka|2026|N07"", ""Melaka|2026|N10"", ""Melaka|2026|N14"", ""Melaka|2026|N15"", ""Melaka|2026|N16"", ""Melaka|2026|N18"", ""Melaka|2026|N24"", ""Melaka|2026|N26"", ""Negeri Sembilan|2026|N06"", ""Negeri Sembilan|2026|N07"", ""Negeri Sembilan|2026|N10"", ""Negeri Sembilan|2026|N11"", ""Negeri Sembilan|2026|N15"", ""Negeri Sembilan|2026|N26"", ""Negeri Sembilan|2026|N33"", ""Johor|2026|N04"", ""Johor|2026|N05"", ""Johor|2026|N07"", ""Johor|2026|N08"", ""Johor|2026|N11"", ""Johor|2026|N13"", ""Johor|2026|N14"", ""Johor|2026|N15"", ""Johor|2026|N32"", ""Johor|2026|N39"", ""Johor|2026|N40"", ""Johor|2026|N41"", ""Johor|2026|N43"", ""Johor|2026|N44"", ""Johor|2026|N49"", ""Johor|2026|N53"", ""Sarawak|2026|N09"", ""Sarawak|2026|N12"", ""Sarawak|2026|N13"", ""Sarawak|2026|N17"", ""Sarawak|2026|N19"", ""Sarawak|2026|N34"", ""Sarawak|2026|N38"", ""Sarawak|2026|N40"", ""Sarawak|2026|N46"", ""Sarawak|2026|N47"", ""Sarawak|2026|N51"", ""Sarawak|2026|N54"", ""Sarawak|2026|N55"", ""Sarawak|2026|N64"", ""Sarawak|2026|N67"", ""Sarawak|2026|N69"", ""Sarawak|2026|N73"", ""Sarawak|2026|N76"", ""Sarawak|2026|N77"", ""Sarawak|2026|N79"", ""Sarawak|2026|N80"", ""Sarawak|2026|N81""]"
+exclude_both_flagged,sqrt__pam__k6,171,1.0,0,[]
+exclude_both_flagged,sqrt__average_linkage__k2,171,1.0,0,[]
+exclude_both_flagged,sqrt__average_linkage__k3,171,1.0,0,[]
+exclude_both_flagged,sqrt__average_linkage__k4,171,1.0,0,[]
+exclude_both_flagged,sqrt__average_linkage__k5,171,1.0,0,[]
+exclude_both_flagged,sqrt__average_linkage__k6,171,1.0,0,[]
+prior_input_melaka_n02,raw__kmeans__k2,173,1.0,0,[]
+prior_input_melaka_n02,raw__kmeans__k3,173,1.0,0,[]
+prior_input_melaka_n02,raw__kmeans__k4,173,1.0,0,[]
+prior_input_melaka_n02,raw__kmeans__k5,173,0.6107592832667316,30,"[""Melaka|2026|N01"", ""Melaka|2026|N05"", ""Melaka|2026|N10"", ""Melaka|2026|N13"", ""Melaka|2026|N20"", ""Melaka|2026|N24"", ""Negeri Sembilan|2026|N09"", ""Negeri Sembilan|2026|N12"", ""Negeri Sembilan|2026|N14"", ""Negeri Sembilan|2026|N17"", ""Negeri Sembilan|2026|N20"", ""Negeri Sembilan|2026|N21"", ""Negeri Sembilan|2026|N22"", ""Negeri Sembilan|2026|N24"", ""Negeri Sembilan|2026|N27"", ""Negeri Sembilan|2026|N29"", ""Negeri Sembilan|2026|N35"", ""Johor|2026|N01"", ""Johor|2026|N13"", ""Johor|2026|N17"", ""Johor|2026|N20"", ""Johor|2026|N21"", ""Johor|2026|N27"", ""Johor|2026|N48"", ""Johor|2026|N49"", ""Johor|2026|N55"", ""Johor|2026|N56"", ""Sarawak|2026|N22"", ""Sarawak|2026|N31"", ""Sarawak|2026|N64""]"
+prior_input_melaka_n02,raw__kmeans__k6,173,1.0,0,[]
+prior_input_melaka_n02,raw__pam__k2,173,1.0,0,[]
+prior_input_melaka_n02,raw__pam__k3,173,1.0,0,[]
+prior_input_melaka_n02,raw__pam__k4,173,1.0,0,[]
+prior_input_melaka_n02,raw__pam__k5,173,1.0,0,[]
+prior_input_melaka_n02,raw__pam__k6,173,0.5956412637605295,52,"[""Melaka|2026|N02"", ""Melaka|2026|N03"", ""Melaka|2026|N04"", ""Melaka|2026|N08"", ""Melaka|2026|N11"", ""Melaka|2026|N12"", ""Melaka|2026|N13"", ""Melaka|2026|N16"", ""Melaka|2026|N17"", ""Melaka|2026|N19"", ""Melaka|2026|N26"", ""Negeri Sembilan|2026|N05"", ""Negeri Sembilan|2026|N06"", ""Negeri Sembilan|2026|N08"", ""Negeri Sembilan|2026|N11"", ""Negeri Sembilan|2026|N12"", ""Negeri Sembilan|2026|N13"", ""Negeri Sembilan|2026|N14"", ""Negeri Sembilan|2026|N16"", ""Negeri Sembilan|2026|N20"", ""Negeri Sembilan|2026|N22"", ""Negeri Sembilan|2026|N24"", ""Negeri Sembilan|2026|N29"", ""Negeri Sembilan|2026|N32"", ""Johor|2026|N05"", ""Johor|2026|N06"", ""Johor|2026|N09"", ""Johor|2026|N12"", ""Johor|2026|N17"", ""Johor|2026|N19"", ""Johor|2026|N21"", ""Johor|2026|N24"", ""Johor|2026|N25"", ""Johor|2026|N27"", ""Johor|2026|N36"", ""Johor|2026|N39"", ""Johor|2026|N48"", ""Johor|2026|N49"", ""Johor|2026|N53"", ""Sarawak|2026|N01"", ""Sarawak|2026|N09"", ""Sarawak|2026|N17"", ""Sarawak|2026|N18"", ""Sarawak|2026|N38"", ""Sarawak|2026|N40"", ""Sarawak|2026|N55"", ""Sarawak|2026|N60"", ""Sarawak|2026|N74"", ""Sarawak|2026|N76"", ""Sarawak|2026|N79"", ""Sarawak|2026|N80"", ""Sarawak|2026|N81""]"
+prior_input_melaka_n02,raw__average_linkage__k2,173,1.0,0,[]
+prior_input_melaka_n02,raw__average_linkage__k3,173,1.0,0,[]
+prior_input_melaka_n02,raw__average_linkage__k4,173,1.0,0,[]
+prior_input_melaka_n02,raw__average_linkage__k5,173,1.0,0,[]
+prior_input_melaka_n02,raw__average_linkage__k6,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__kmeans__k2,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__kmeans__k3,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__kmeans__k4,173,0.9507191027763112,3,"[""Melaka|2026|N06"", ""Johor|2026|N29"", ""Sarawak|2026|N55""]"
+prior_input_melaka_n02,sqrt__kmeans__k5,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__kmeans__k6,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__pam__k2,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__pam__k3,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__pam__k4,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__pam__k5,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__pam__k6,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__average_linkage__k2,173,1.0,0,[]
+prior_input_melaka_n02,sqrt__average_linkage__k3,173,0.8515540557672101,1,"[""Sarawak|2026|N79""]"
+prior_input_melaka_n02,sqrt__average_linkage__k4,173,0.9911278498638496,1,"[""Sarawak|2026|N79""]"
+prior_input_melaka_n02,sqrt__average_linkage__k5,173,0.9901125515037984,1,"[""Sarawak|2026|N79""]"
+prior_input_melaka_n02,sqrt__average_linkage__k6,173,0.9900799347043293,1,"[""Sarawak|2026|N79""]"

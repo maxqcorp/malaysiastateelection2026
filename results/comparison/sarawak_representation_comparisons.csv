@@ -1,0 +1,16 @@
+method,k,representation_a,representation_b,ari
+kmeans,2,raw,sqrt,0.32963103361132173
+kmeans,3,raw,sqrt,0.21236935423665548
+kmeans,4,raw,sqrt,0.39888258313132485
+kmeans,5,raw,sqrt,0.5267376137746222
+kmeans,6,raw,sqrt,0.4128108637022021
+pam,2,raw,sqrt,-0.014593274886250101
+pam,3,raw,sqrt,0.28866437906312725
+pam,4,raw,sqrt,0.37427653099280017
+pam,5,raw,sqrt,0.48972944205238034
+pam,6,raw,sqrt,0.5530916224089063
+average_linkage,2,raw,sqrt,-0.02590827873734352
+average_linkage,3,raw,sqrt,-0.005384977013108325
+average_linkage,4,raw,sqrt,0.2950155231983629
+average_linkage,5,raw,sqrt,0.3727155362193384
+average_linkage,6,raw,sqrt,0.3884716490068473

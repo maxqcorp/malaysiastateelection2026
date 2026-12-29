@@ -1,0 +1,8 @@
+﻿Table 1. Measures of Competition in a Contested Constituency
+Measure,Calculation,Electoral interpretation
+Candidate count,m,Names on the ballot
+Winning share (%),100p₁,Support for the winner among valid votes
+Margin (points),100(p₁ − p₂),Lead over the nearest rival
+Other votes (%),100(1 − p₁ − p₂),Combined share below second place
+Effective count,1 / Σⱼ pⱼ²,Number of equally supported candidates giving the observed concentration
+"All shares use valid votes. Candidates are ordered by votes received, irrespective of party."

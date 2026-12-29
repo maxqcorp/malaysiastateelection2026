@@ -1,0 +1,314 @@
+[
+  {
+    "held_out_state": "Johor",
+    "representation": "raw",
+    "cluster": 0,
+    "training_medoid_id": "Melaka|2026|N01",
+    "ranked_shares": [
+      0.7006139400505598,
+      0.259750812567714,
+      0.03963524738172625,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Johor",
+    "representation": "raw",
+    "cluster": 1,
+    "training_medoid_id": "Sarawak|2026|N23",
+    "ranked_shares": [
+      0.8199532346063912,
+      0.15808120172890244,
+      0.0219655636647063,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Johor",
+    "representation": "raw",
+    "cluster": 2,
+    "training_medoid_id": "Negeri Sembilan|2026|N13",
+    "ranked_shares": [
+      0.57364991043866,
+      0.40546514729982086,
+      0.020884942261519112,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Johor",
+    "representation": "sqrt",
+    "cluster": 0,
+    "training_medoid_id": "Negeri Sembilan|2026|N16",
+    "ranked_shares": [
+      0.7552862300154719,
+      0.1979112944816916,
+      0.04680247550283651,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Johor",
+    "representation": "sqrt",
+    "cluster": 1,
+    "training_medoid_id": "Melaka|2026|N25",
+    "ranked_shares": [
+      0.7812599174865122,
+      0.21874008251348778,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Johor",
+    "representation": "sqrt",
+    "cluster": 2,
+    "training_medoid_id": "Negeri Sembilan|2026|N13",
+    "ranked_shares": [
+      0.57364991043866,
+      0.40546514729982086,
+      0.020884942261519112,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Melaka",
+    "representation": "raw",
+    "cluster": 0,
+    "training_medoid_id": "Sarawak|2026|N11",
+    "ranked_shares": [
+      0.5417631172839507,
+      0.41801697530864196,
+      0.029176311728395063,
+      0.011043595679012346,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Melaka",
+    "representation": "raw",
+    "cluster": 1,
+    "training_medoid_id": "Negeri Sembilan|2026|N02",
+    "ranked_shares": [
+      0.6807592752372735,
+      0.27965918895599656,
+      0.03958153580672994,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Melaka",
+    "representation": "raw",
+    "cluster": 2,
+    "training_medoid_id": "Sarawak|2026|N22",
+    "ranked_shares": [
+      0.8124647717207505,
+      0.1550044286979628,
+      0.03253079958128674,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Melaka",
+    "representation": "sqrt",
+    "cluster": 0,
+    "training_medoid_id": "Johor|2026|N42",
+    "ranked_shares": [
+      0.53752241482367,
+      0.4289151225343694,
+      0.030648535564853557,
+      0.0029139270771069933,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Melaka",
+    "representation": "sqrt",
+    "cluster": 1,
+    "training_medoid_id": "Sarawak|2026|N18",
+    "ranked_shares": [
+      0.724813995576111,
+      0.2040016086869093,
+      0.0711843957369797,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Melaka",
+    "representation": "sqrt",
+    "cluster": 2,
+    "training_medoid_id": "Negeri Sembilan|2026|N19",
+    "ranked_shares": [
+      0.7450519959745052,
+      0.2549480040254948,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Negeri Sembilan",
+    "representation": "raw",
+    "cluster": 0,
+    "training_medoid_id": "Johor|2026|N30",
+    "ranked_shares": [
+      0.6639942989488687,
+      0.29586079933487736,
+      0.033909377041392005,
+      0.006235524674861928,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Negeri Sembilan",
+    "representation": "raw",
+    "cluster": 1,
+    "training_medoid_id": "Sarawak|2026|N44",
+    "ranked_shares": [
+      0.8194241093216204,
+      0.15287945339189848,
+      0.02769643728648121,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Negeri Sembilan",
+    "representation": "raw",
+    "cluster": 2,
+    "training_medoid_id": "Sarawak|2026|N11",
+    "ranked_shares": [
+      0.5417631172839507,
+      0.41801697530864196,
+      0.029176311728395063,
+      0.011043595679012346,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Negeri Sembilan",
+    "representation": "sqrt",
+    "cluster": 0,
+    "training_medoid_id": "Melaka|2026|N17",
+    "ranked_shares": [
+      0.6064508459801086,
+      0.3446526924753338,
+      0.044339660022982126,
+      0.004556801521575464,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Negeri Sembilan",
+    "representation": "sqrt",
+    "cluster": 1,
+    "training_medoid_id": "Sarawak|2026|N50",
+    "ranked_shares": [
+      0.7470920926261871,
+      0.2529079073738128,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Negeri Sembilan",
+    "representation": "sqrt",
+    "cluster": 2,
+    "training_medoid_id": "Johor|2026|N35",
+    "ranked_shares": [
+      0.7490244017114109,
+      0.16385349569796417,
+      0.08712210259062485,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Sarawak",
+    "representation": "raw",
+    "cluster": 0,
+    "training_medoid_id": "Negeri Sembilan|2026|N15",
+    "ranked_shares": [
+      0.6752370710724411,
+      0.27529572783263273,
+      0.04946720109492619,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Sarawak",
+    "representation": "raw",
+    "cluster": 1,
+    "training_medoid_id": "Melaka|2026|N28",
+    "ranked_shares": [
+      0.7871887287024901,
+      0.17300131061598953,
+      0.03980996068152032,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Sarawak",
+    "representation": "raw",
+    "cluster": 2,
+    "training_medoid_id": "Negeri Sembilan|2026|N32",
+    "ranked_shares": [
+      0.5823615624800866,
+      0.3927228700694577,
+      0.024915567450455617,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Sarawak",
+    "representation": "sqrt",
+    "cluster": 0,
+    "training_medoid_id": "Melaka|2026|N17",
+    "ranked_shares": [
+      0.6064508459801086,
+      0.3446526924753338,
+      0.044339660022982126,
+      0.004556801521575464,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Sarawak",
+    "representation": "sqrt",
+    "cluster": 1,
+    "training_medoid_id": "Johor|2026|N56",
+    "ranked_shares": [
+      0.7231174343656658,
+      0.2768825656343342,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "held_out_state": "Sarawak",
+    "representation": "sqrt",
+    "cluster": 2,
+    "training_medoid_id": "Johor|2026|N35",
+    "ranked_shares": [
+      0.7490244017114109,
+      0.16385349569796417,
+      0.08712210259062485,
+      0.0,
+      0.0
+    ]
+  }
+]

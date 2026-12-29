@@ -1,0 +1,11 @@
+﻿Table 7. Electoral Characteristics of Retained and Omitted Seats
+Measure,Kept (43),Omitted (130),Effect,Raw p,Holm p
+Candidate count,2.00,3.00,−.489,< .001,< .001
+Margin (points),45.90,39.22,.163,.110,.331
+Winning share (%),68.36,67.50,.207,.043,.170
+Effective count,1.79,1.86,−.330,.001,.006
+Other votes (%),0.00,4.20,−.469,< .001,< .001
+Larger field,27.9%,73.8%,−45.9,< .001,< .001
+Close race,7.0%,5.4%,+1.6,.711,.711
+Winner below 50%,0.0%,6.9%,−6.9,.114,.331
+The first five rows show medians and Cliff’s delta. The final three give proportions and differences in percentage points. Effects compare retained with omitted seats. Holm adjustment covers all eight tests.

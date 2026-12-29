@@ -1,0 +1,98 @@
+sample,strategy,pct,n,tied_strata,places,extra_to,reported_choice,ari,two,close,below
+current,joint,75,130,Negeri Sembilan-4 | Negeri Sembilan-5,1,Negeri Sembilan-4,True,0.36368412627396574,49,8,7
+current,joint,75,130,Negeri Sembilan-4 | Negeri Sembilan-5,1,Negeri Sembilan-5,False,0.36368412627396574,49,8,7
+current,joint,50,87,Melaka-2 | Melaka-3 | Negeri Sembilan-2,1,Melaka-2,True,0.5378362995018071,33,5,5
+current,joint,50,87,Melaka-2 | Melaka-3 | Negeri Sembilan-2,1,Melaka-3,False,0.5297128387479123,32,5,5
+current,joint,50,87,Melaka-2 | Melaka-3 | Negeri Sembilan-2,1,Negeri Sembilan-2,False,0.5300963881121756,33,5,5
+current,joint,25,43,Negeri Sembilan-4 | Negeri Sembilan-5,1,Negeri Sembilan-4,True,0.6866500322223508,16,1,1
+current,joint,25,43,Negeri Sembilan-4 | Negeri Sembilan-5,1,Negeri Sembilan-5,False,0.6507368176769938,16,1,2
+history,m,75,90,4 | 7,1,4,True,0.8089343369368381,20,22,43
+history,m,75,90,4 | 7,1,7,False,0.8089343369368381,20,21,43
+history,m,50,60,2 | 3 | 5 | 6,2,2 | 3,True,0.9201907632227954,14,17,31
+history,m,50,60,2 | 3 | 5 | 6,2,2 | 5,False,0.947138176987772,14,17,32
+history,m,50,60,2 | 3 | 5 | 6,2,2 | 6,False,0.947138176987772,14,18,32
+history,m,50,60,2 | 3 | 5 | 6,2,3 | 5,False,0.9240727476929996,13,16,32
+history,m,50,60,2 | 3 | 5 | 6,2,3 | 6,False,0.9240727476929996,13,17,32
+history,m,50,60,2 | 3 | 5 | 6,2,5 | 6,False,0.9496844618795839,13,17,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-3 | Melaka-4,True,0.9240727476929996,13,14,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-3 | Melaka-5,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-3 | Melaka-6,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-3 | Negeri Sembilan-2,False,0.9201907632227954,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-3 | Negeri Sembilan-3,False,0.9198871217219841,13,14,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-4 | Melaka-5,False,0.9280865515208814,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-4 | Melaka-6,False,0.9280865515208814,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-4 | Negeri Sembilan-2,False,0.9243281058706931,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-4 | Negeri Sembilan-3,False,0.9240727476929996,13,14,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-5 | Melaka-6,False,0.9280865515208814,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-5 | Negeri Sembilan-2,False,0.9243281058706931,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-5 | Negeri Sembilan-3,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-6 | Negeri Sembilan-2,False,0.9243281058706931,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Melaka-6 | Negeri Sembilan-3,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Johor-4 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9201907632227954,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-4 | Melaka-5,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-4 | Melaka-6,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-4 | Negeri Sembilan-2,False,0.9201907632227954,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-4 | Negeri Sembilan-3,False,0.9198871217219841,13,14,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-5 | Melaka-6,False,0.9240727476929996,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-5 | Negeri Sembilan-2,False,0.9201907632227954,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-5 | Negeri Sembilan-3,False,0.9198871217219841,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-6 | Negeri Sembilan-2,False,0.9201907632227954,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Melaka-6 | Negeri Sembilan-3,False,0.9198871217219841,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-3 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9158844083856855,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-4 | Melaka-5 | Melaka-6,False,0.9280865515208814,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-4 | Melaka-5 | Negeri Sembilan-2,False,0.9243281058706931,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-4 | Melaka-5 | Negeri Sembilan-3,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-4 | Melaka-6 | Negeri Sembilan-2,False,0.9243281058706931,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-4 | Melaka-6 | Negeri Sembilan-3,False,0.9240727476929996,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-4 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9201907632227954,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-5 | Melaka-6 | Negeri Sembilan-2,False,0.9243281058706931,14,17,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-5 | Melaka-6 | Negeri Sembilan-3,False,0.9240727476929996,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-5 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9201907632227954,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-3 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9201907632227954,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-4 | Melaka-5,False,0.9496844618795839,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-4 | Melaka-6,False,0.9496844618795839,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-4 | Negeri Sembilan-2,False,0.947138176987772,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-4 | Negeri Sembilan-3,False,0.9469701607829294,13,14,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-5 | Melaka-6,False,0.9496844618795839,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-5 | Negeri Sembilan-2,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-5 | Negeri Sembilan-3,False,0.9469701607829294,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-6 | Negeri Sembilan-2,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Melaka-6 | Negeri Sembilan-3,False,0.9469701607829294,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-3 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9443367782158679,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-4 | Melaka-5 | Melaka-6,False,0.9522762201533786,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-4 | Melaka-5 | Negeri Sembilan-2,False,0.9498178416001588,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-4 | Melaka-5 | Negeri Sembilan-3,False,0.9496844618795839,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-4 | Melaka-6 | Negeri Sembilan-2,False,0.9498178416001588,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-4 | Melaka-6 | Negeri Sembilan-3,False,0.9496844618795839,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-4 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.947138176987772,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2,False,0.9498178416001588,14,17,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-3,False,0.9496844618795839,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-5 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Johor-4 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6,False,0.9496844618795839,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-4 | Melaka-5 | Negeri Sembilan-2,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-4 | Melaka-5 | Negeri Sembilan-3,False,0.9469701607829294,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-4 | Melaka-6 | Negeri Sembilan-2,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-4 | Melaka-6 | Negeri Sembilan-3,False,0.9469701607829294,13,15,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-4 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9443367782158679,14,15,31
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-5 | Melaka-6 | Negeri Sembilan-2,False,0.947138176987772,14,17,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-5 | Melaka-6 | Negeri Sembilan-3,False,0.9469701607829294,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-5 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9443367782158679,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-3 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.9443367782158679,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2,False,0.9498178416001588,14,17,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-3,False,0.9496844618795839,13,16,33
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-4 | Melaka-5 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-4 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.947138176987772,14,16,32
+history,joint,50,60,Johor-3 | Johor-4 | Melaka-3 | Melaka-4 | Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,4,Melaka-5 | Melaka-6 | Negeri Sembilan-2 | Negeri Sembilan-3,False,0.947138176987772,14,17,33
+history,m,25,30,4 | 7,1,4,True,1.0,7,7,21
+history,m,25,30,4 | 7,1,7,False,1.0,7,7,21
+Johor,m,50,28,3 | 4,1,3,True,0.8081705150976909,0,4,13
+Johor,m,50,28,3 | 4,1,4,False,0.8081705150976909,0,4,13
+Melaka,m,50,14,3 | 4 | 5 | 6,2,3 | 4,True,1.0,0,2,9
+Melaka,m,50,14,3 | 4 | 5 | 6,2,3 | 5,False,0.8040201005025126,0,3,10
+Melaka,m,50,14,3 | 4 | 5 | 6,2,3 | 6,False,1.0,0,2,10
+Melaka,m,50,14,3 | 4 | 5 | 6,2,4 | 5,False,0.7768513977439921,0,3,10
+Melaka,m,50,14,3 | 4 | 5 | 6,2,4 | 6,False,1.0,0,2,10
+Melaka,m,50,14,3 | 4 | 5 | 6,2,5 | 6,False,0.7768513977439921,0,3,11
+Negeri Sembilan,m,50,18,2 | 3,1,2,True,1.0,14,5,0
+Negeri Sembilan,m,50,18,2 | 3,1,3,False,0.8177641653905053,13,6,1

@@ -19,16 +19,10 @@ def run(args,cwd=None,to=None):
 if __name__=='__main__':
     start=time.monotonic()
     job=sys.argv[1] if len(sys.argv)>1 else 'check'
-    if job not in ['check','hashes','tests','rebuild']:raise SystemExit('Choose hashes, tests, check, or rebuild')
+    if job not in ['check','hashes','rebuild']:raise SystemExit('Choose hashes, check, or rebuild')
     hashes()
     if job=='hashes':sys.exit()
     base=root
-    if job=='tests':
-        run('-m unittest discover -s tests','toolkit')
-        sys.exit()
-    needed=(root/'data'/'candidates.csv',root/'data'/'previous_assignments.csv',root/'results'/'profiles.csv',root/'tables'/'Table_1.csv')
-    if any(not f.exists() for f in needed):
-        raise SystemExit('This code-first release requires the additional research inputs and expected outputs described in INPUTS_REQUIRED.md. Use tests for standalone toolkit verification.')
     if job=='rebuild':
         base=Path(sys.argv[2]).resolve() if len(sys.argv)>2 else root.parent/'reproduced'
         if root in base.parents or base.exists():raise SystemExit('Choose a new directory outside the archive')

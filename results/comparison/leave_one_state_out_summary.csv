@@ -1,0 +1,9 @@
+held_out_state,representation,training_n,test_n,held_state_in_training,assignment_counts,held_vs_pooled_k3_ari,nearest_distance_median,distance_gap_median,interpretation,raw_vs_sqrt_transfer_ari
+Johor,raw,117,56,False,"{""0"": 22, ""2"": 23, ""1"": 11}",0.8337394295542497,0.08333295210163688,0.0902058475511947,"agreement with exploratory pooled reference, not predictive accuracy",0.524140809795464
+Johor,sqrt,117,56,False,"{""1"": 7, ""2"": 26, ""0"": 23}",0.369861581528822,0.1461593060648024,0.10048529757569545,"agreement with exploratory pooled reference, not predictive accuracy",0.524140809795464
+Melaka,raw,145,28,False,"{""1"": 11, ""2"": 12, ""0"": 5}",1.0,0.06688531069443107,0.09644049550748351,"agreement with exploratory pooled reference, not predictive accuracy",0.20300846524215624
+Melaka,sqrt,145,28,False,"{""1"": 10, ""2"": 11, ""0"": 7}",0.7447342187349262,0.09821834971371937,0.11873075102114808,"agreement with exploratory pooled reference, not predictive accuracy",0.20300846524215624
+Negeri Sembilan,raw,137,36,False,"{""2"": 14, ""0"": 12, ""1"": 10}",0.8371082842072604,0.06457735911017856,0.09643100475908092,"agreement with exploratory pooled reference, not predictive accuracy",0.2275839733506061
+Negeri Sembilan,sqrt,137,36,False,"{""1"": 12, ""0"": 14, ""2"": 10}",0.9167442341503775,0.10857259247298756,0.09623790227582427,"agreement with exploratory pooled reference, not predictive accuracy",0.2275839733506061
+Sarawak,raw,120,53,False,"{""0"": 18, ""2"": 12, ""1"": 23}",0.8739427204278376,0.0768994543234565,0.11625323790602068,"agreement with exploratory pooled reference, not predictive accuracy",0.12696796499183172
+Sarawak,sqrt,120,53,False,"{""2"": 12, ""1"": 29, ""0"": 12}",0.9049663629244679,0.12079519395935392,0.10873912911475112,"agreement with exploratory pooled reference, not predictive accuracy",0.12696796499183172
